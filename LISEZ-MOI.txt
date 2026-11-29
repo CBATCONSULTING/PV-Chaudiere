@@ -1,11 +1,24 @@
-DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 36 (29/11/2026)
+DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 37 (29/11/2026)
 =====================================================================
+
+NOUVEAU EN VERSION 37
+- Salle de bains : vraie grille. Le client choisit son projet (rénovation, baignoire -> douche, italienne, meuble, WC, carrelage), la surface, le matériel, le délai. Le technicien a en plus la grille complète : dépose et gravats, sol, murs / faïence, douche, baignoire, meuble et WC, plomberie, électricité (volumes, VMC), contraintes du chantier et mesures (longueur, largeur, hauteur, m² de faïence et de sol). Tout part dans le PDF envoyé au bureau. Photos adaptées (pièce, baignoire / douche, sous le lavabo, sol, VMC et prises).
+- Salle de bains, technicien : PLAN DE LA PIÈCE. On entre, mur A = le mur de gauche, puis on tourne vers la droite (B, C, D…, murs en plus pour une pièce en L). Longueur de chaque mur en cm + hauteur sous plafond. Puis on place porte, fenêtre, arrivées d'eau froide / chaude, évacuations, WC, VMC, prises, baignoire, douche, meuble : sur quel mur, à combien du coin gauche, à quelle hauteur. L'appli dessine le plan vu de dessus et chaque mur de face, vérifie que le plan se referme, calcule le sol et les murs en m² (porte et fenêtre déduites) et remplit les mesures. Le plan part dans le PDF du bureau.
+- Plus de mots « chaudière » dans les demandes qui n'en ont pas : « Adresse des travaux » (salle de bains, plomberie, autres travaux), « Adresse du chauffe-eau » (chauffe-eau électrique).
+- Radiateurs : chaque radiateur a son type (eau chaude, électrique, sèche-serviettes électrique, eau chaude ou mixte) et on peut remplacer, ajouter ou déplacer. Le chauffage individuel / collectif et le tuyau ne sont demandés que s'il y a de l'eau chaude. Électrique : sortie de câble existante, prise à remplacer ou ligne à créer (signalée « à chiffrer à part » sur le devis). Prix Atlantic Cedeo (Sokio, Agilia+, Nirvana+, 2012, Adelis, Doris) sur la ligne « TVX et fourniture ». Pas de vidange ni de matériel de plomberie sur le devis quand tout est électrique.
 
 NOUVEAU EN VERSION 36 (29/11/2026)
 ----------------------------------
 - Android : quand on touche un bouton « Photo », l'appli demande maintenant
   « 📷 Prendre une photo » ou « 🖼️ Choisir dans la galerie ». Avant, les Android récents
   ouvraient seulement la galerie (sans appareil photo). iPhone : inchangé.
+- Technicien Omar HABOUD ajouté à la liste (mail omar@decif.fr).
+- Bureau : « Plage horaire » sous la date du RDV (8h-10h, 10h-12h, 14h-16h, 16h-18h ou une
+  heure). Nouveau bouton « ✉️ Envoyer au technicien par mail » (pré-visite, entretien,
+  dépannage, travaux) : ouvre Gmail avec le mail prêt, adressé au technicien choisi
+  (djilali@ / yanis@ / omar@decif.fr). Objet : « RDV 02/12/2026 8h-10h – DUPONT Marie –
+  Courbevoie – Entretien sous contrat ». Texte : adresse, accès, personne sur place, demande
+  et le lien qui ouvre la fiche du technicien déjà remplie (plus besoin de déposer le PDF).
 - sw.js : decif-previsite-v36-2026-11-29. Remplacer TOUS les fichiers.
 
 NOUVEAU EN VERSION 35 (28/11/2026)
