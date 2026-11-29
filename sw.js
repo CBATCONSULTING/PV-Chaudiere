@@ -1,6 +1,6 @@
 /* DECIF Pré-visite — fonctionnement hors ligne.
    À chaque mise à jour du questionnaire, changer VERSION pour que les téléphones récupèrent la nouvelle version. */
-const VERSION = 'decif-previsite-v35-2026-11-28';
+const VERSION = 'decif-previsite-v36-2026-11-29';
 const FILES = [
   './',
   './index.html',

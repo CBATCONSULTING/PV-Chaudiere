@@ -142,6 +142,25 @@ new MutationObserver(ms=>ms.forEach(m=>{if(m.type==='characterData')chk(m.target
 })();
 
 </script><script>
+/* V36 : sur Android, le bouton « Photo » ouvrait seulement la galerie (sélecteur de photos
+   d'Android 13+, sans appareil photo). On propose : « Prendre une photo » / « Choisir dans la galerie ». */
+(function(){
+if(!/Android/i.test(navigator.userAgent))return;
+const st=document.createElement('style');st.textContent='#camSheet{position:fixed;inset:0;background:#0007;z-index:99998;display:flex;align-items:flex-end;justify-content:center}#camSheet .in{background:#fff;width:100%;max-width:480px;border-radius:16px 16px 0 0;padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px))}#camSheet button{display:block;width:100%;border:0;border-radius:12px;padding:15px;margin:6px 0;font:800 17px system-ui;background:#0069b4;color:#fff}#camSheet button.g{background:#e8f1fb;color:#0b3c6b}#camSheet button.x{background:none;color:#64748b;font-weight:600}';
+document.head.appendChild(st);
+let busy=false;
+document.addEventListener('click',e=>{const inp=e.target;if(!(inp instanceof HTMLInputElement)||inp.type!=='file')return;
+ const acc=(inp.getAttribute('accept')||'');if(!/image/.test(acc)||inp.hasAttribute('capture')||busy)return;
+ e.preventDefault();e.stopPropagation();
+ const sh=document.createElement('div');sh.id='camSheet';sh.innerHTML='<div class="in"><button type="button" data-a="cam">📷 Prendre une photo</button><button type="button" class="g" data-a="gal">🖼️ Choisir dans la galerie</button><button type="button" class="x" data-a="no">Annuler</button></div>';
+ document.body.appendChild(sh);
+ sh.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b&&ev.target!==sh)return;const a=b?b.dataset.a:'no';sh.remove();if(a==='no')return;
+  busy=true;if(a==='cam')inp.setAttribute('capture','environment');
+  try{inp.click()}finally{setTimeout(()=>{if(a==='cam')inp.removeAttribute('capture');busy=false},500)}});
+},true);
+})();
+
+</script><script>
 /* ===== V21 : Entretien (bureau) — étape 1 : appel du client ; étape 2 : photos, appareil, souhait, options, devis ===== */
 // TVA (décision de Florent, 14/11/2026) : 5,5 % pour la condensation, 10 % pour les autres appareils — prix TTC inchangés
 // Tarifs DECIF TTC validés le 10/11/2026 : p = visite ponctuelle, c = contrat annuel, cU = contrat avec ballon UPEC, ram = ramonage en option

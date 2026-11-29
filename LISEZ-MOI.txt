@@ -1,5 +1,12 @@
-DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 35 (28/11/2026)
+DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 36 (29/11/2026)
 =====================================================================
+
+NOUVEAU EN VERSION 36 (29/11/2026)
+----------------------------------
+- Android : quand on touche un bouton « Photo », l'appli demande maintenant
+  « 📷 Prendre une photo » ou « 🖼️ Choisir dans la galerie ». Avant, les Android récents
+  ouvraient seulement la galerie (sans appareil photo). iPhone : inchangé.
+- sw.js : decif-previsite-v36-2026-11-29. Remplacer TOUS les fichiers.
 
 NOUVEAU EN VERSION 35 (28/11/2026)
 ----------------------------------
