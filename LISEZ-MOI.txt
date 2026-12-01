@@ -1,5 +1,11 @@
-DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 38 (30/11/2026)
+DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 39 (01/12/2026)
 =====================================================================
+
+NOUVEAU EN VERSION 39
+- Choix de la chaudière simplifié (demande de Djilali) : plus de liste « Type d'appareil » à remplir avant. On choisit la marque, puis directement le modèle dans une seule liste rangée en deux groupes « Basse température » et « Condensation ». Le type se remplit tout seul.
+- Noms courts dans la liste (ex. « ThemaPlus Bas-NOx V 25 · VMC · micro-accu · 18 kW ») ; le détail reste dans la fiche sous la liste.
+- Les modèles qui correspondent à la sortie des fumées cochée (VMC, cheminée, ventouse) sont en haut de leur groupe.
+- Rien n'est interdit : plus de ⛔ / ⚠️ ni de rouge dans la liste. Le cadre « La chaudière convient-elle ? » reste sous la chaudière choisie, comme un conseil.
 
 NOUVEAU EN VERSION 38 (comprend aussi tout ce qui était prévu pour la 37)
 - Salle de bains : vraie grille. Le client choisit son projet (rénovation, baignoire -> douche, italienne, meuble, WC, carrelage), la surface, le matériel, le délai. Le technicien a en plus la grille complète : dépose et gravats, sol, murs / faïence, douche, baignoire, meuble et WC, plomberie, électricité (volumes, VMC), contraintes du chantier et mesures (longueur, largeur, hauteur, m² de faïence et de sol). Tout part dans le PDF envoyé au bureau. Photos adaptées (pièce, baignoire / douche, sous le lavabo, sol, VMC et prises).
