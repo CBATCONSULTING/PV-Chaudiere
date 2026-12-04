@@ -1,5 +1,15 @@
-DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 39 (01/12/2026)
+DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 40 (04/12/2026)
 =====================================================================
+
+NOUVEAU EN VERSION 40 (04/12/2026)
+- Chaudière : une seule tuile « Chaudière », puis deux boutons « 🔥 À gaz » / « ⚡ Électrique » (au bureau : « Chaudière à gaz » / « Chaudière électrique »). Électrique : pas de gaz, pas de fumées, pas de Dekra ni de Visa PG, TVA 10 %.
+- Catalogue : Gretel SCAV 6 / 9 / 12 et DCSV 15 / 18 / 21 / 24 (prix publics, DCSV18 au prix DECIF 2 500 € HT, achat 1 943,50 €), Bosch Tronic Heat 3500 9 / 18 / 24 kW (prix publics Cedeo). Prix de vente modifiable.
+- Puissance conseillée (calcul de l'étape 4 ou saisie) : alerte et mention « posée à la demande expresse du client » si la chaudière est moins puissante.
+- Électricité calculée et inscrite sur le devis : intensité par phase, câble, disjoncteur, différentiel 30 mA, abonnement conseillé (tableau Gretel).
+- Forfait main-d'œuvre 1 950 € HT modifiable, prestations à cocher / décocher + texte libre ; fournitures à cocher (quantité et prix modifiables) + lignes libres.
+- PDF « 2 - … Devis remplacement chaudiere electrique », « 3 - … Fiche preparation INTERNE » (marge si le prix d'achat est connu) et, le jour de la pose, « 4 - … PV de reception et mise en service » avec signatures.
+- Conditions du devis électrique à jour : assurance AXA (contrat 0000021468216804), mention TVA certifiée par le client (plus d'attestation Cerfa), médiateur à compléter.
+- Exemple de référence : M. Dominique LACOURT, Gretel DCSV18 — 5 861,39 € HT / 6 447,53 € TTC.
 
 NOUVEAU EN VERSION 39
 - Choix de la chaudière simplifié (demande de Djilali) : plus de liste « Type d'appareil » à remplir avant. On choisit la marque, puis directement le modèle dans une seule liste rangée en deux groupes « Basse température » et « Condensation ». Le type se remplit tout seul.
