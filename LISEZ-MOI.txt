@@ -1,5 +1,16 @@
-DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 40 (04/12/2026)
+DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 41 (15/12/2026)
 =====================================================================
+
+NOUVEAU EN VERSION 41 (15/12/2026)
+- Assurance : AXA France IARD, contrat n° 0000021468216804, partout (devis, conditions, compte rendu, page entretien, mails). Plus de mention MMA.
+- Conditions de vente : plus d'« attestation de TVA » à renvoyer (la mention signée sur le devis suffit) ; ligne des pénalités clarifiée (article L. 441-10). Le médiateur sera mis à jour après vérification par Nelly.
+- Autorisation du syndic : cochée d'office avec un cordiste seulement pour une ventouse en façade. Tubage de cheminée ou sortie en toiture : plus cochée d'office.
+- Devis estimatif (photos) : nouveau texte en tête — « à valider par un rendez-vous sur place gratuit et sans engagement », remplacement standard sous réserve des condensats, du conduit, de l'accès toiture et de tout point non visible. Même texte dans le mail type.
+- Formulaire client « Photos pour un devis de chaudière » : nouveau bloc « Votre logement » (surface, hauteur sous plafond, nombre de radiateurs, nombre d'étages de l'immeuble).
+- ELM Leblanc : la Mégalis iCONDENS 25 kW est proposée par défaut (modifiable).
+- Dosseret : alerte rouge si le dosseret choisi ne correspond pas à l'ancienne chaudière (ex. Saunier Duval -> iDOS GA 7, pas GA 8).
+- Kit Renolux renommé « Kit tubage complet Renolux C3 Ø80 : sortie de toit + solin + plaque + raccord bas ».
+- Aide GRDF (400 € HT) suspendue : bouton bloqué (offre terminée le 30/11/2026), réactivable si GRDF la renouvelle.
 
 NOUVEAU EN VERSION 40 (04/12/2026)
 - Chaudière : une seule tuile « Chaudière », puis deux boutons « 🔥 À gaz » / « ⚡ Électrique » (au bureau : « Chaudière à gaz » / « Chaudière électrique »). Électrique : pas de gaz, pas de fumées, pas de Dekra ni de Visa PG, TVA 10 %.
