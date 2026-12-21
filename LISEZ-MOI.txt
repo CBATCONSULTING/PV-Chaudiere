@@ -1,5 +1,14 @@
-DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 41 (15/12/2026)
+DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 42 (21/12/2026)
 =====================================================================
+
+NOUVEAU EN VERSION 42 (21/12/2026)
+- Fin de chantier, certificat Dekra case (6) : nouvelle question obligatoire « Tuyauterie gaz neuve ou modifiée ? ». Non : la case (6) reste vide sur la fiche CC2 (« Rien modifié : laisser la case (6) vide sur Dekra ») et les champs matériau / longueur / diamètre sont masqués. Oui : la longueur devient obligatoire. Avant, « Cuivre » était choisi d'office et sortait « CU - longueur ? » sur la fiche Dekra.
+- Visa Qualité PG : si rien n'a été modifié, les points de tuyauterie neuve (1.6, 1.7, 1.8, 1.9, 1.11, 1.12, 1.21, 1.22, 1.23) passent tout seuls en « sans objet » (le bouton « Tout valider le reste » ne les coche plus). Le point 2.5 (OCA bouchonné en l'absence d'appareil) est en « sans objet » par défaut. Les points sur l'existant (1.1, 1.2, 1.5, 1.20, 1.24…) restent à valider.
+- Mesures obligatoires (chaudière gaz) : pression, CO et CO2 fumées, température des fumées et température retour ne peuvent plus être sautées (« Terminer quand même » ne suffit plus). Aucune valeur n'est jamais remplie à la place du technicien.
+- Nouvelle alerte : chaudière à condensation dont les fumées dépassent de plus de 20 °C la température retour (elle ne condense pas : refaire la mesure chaudière stabilisée).
+- CO ambiant > 10 ppm : réception « sans réserve » impossible (danger grave et immédiat).
+- Obligatoires avant de terminer : n° de série (chaudière et chauffe-bain) et nom du technicien (il remplit aussi « représentant de DECIF » sur le PV). Le n° de devis reste facultatif.
+- Écran d'accueil : la version affichée est la même partout (il restait « Version 40 » sur un écran).
 
 NOUVEAU EN VERSION 41 (15/12/2026)
 - Assurance : AXA France IARD, contrat n° 0000021468216804, partout (devis, conditions, compte rendu, page entretien, mails). Plus de mention MMA.
