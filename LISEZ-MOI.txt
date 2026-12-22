@@ -1,5 +1,10 @@
-DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 42 (21/12/2026)
+DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 43 (22/12/2026)
 =====================================================================
+
+NOUVEAU EN VERSION 43 (22/12/2026)
+- SIRET 452 290 927 00030 (établissement Centre d'Affaires Mermoz) partout à la place de 00022 : devis, PV, fin de chantier, fiche CC2, demandes d'entretien, attestations.
+- Médiateur de la consommation : CM2C (49 rue de Ponthieu, 75008 Paris, www.cm2c.net) à la place du « médiateur du tribunal d'instance » (conditions des devis et des contrats d'entretien).
+- Page entretien, certificat de ramonage : conduit ramoné (type, diamètre, longueur, parcours), vacuité (libre / obstrué, avec alerte « ne pas utiliser l'appareil »), état constaté, observations, n° de certificat, intervenant qualifié ; références art. R. 1331-71, R. 1331-74 et R. 1331-75 du code de la santé publique. Le bloc ramonage apparaît aussi pour une chaudière à condensation raccordée à une cheminée.
 
 NOUVEAU EN VERSION 42 (21/12/2026)
 - Fin de chantier, certificat Dekra case (6) : nouvelle question obligatoire « Tuyauterie gaz neuve ou modifiée ? ». Non : la case (6) reste vide sur la fiche CC2 (« Rien modifié : laisser la case (6) vide sur Dekra ») et les champs matériau / longueur / diamètre sont masqués. Oui : la longueur devient obligatoire. Avant, « Cuivre » était choisi d'office et sortait « CU - longueur ? » sur la fiche Dekra.
